@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Event Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Live Event Tracker</h1>
+            <p class="subtitle">Find and track live events near you in real-time</p>
+        </header>
+
+        <div class="controls">
+            <div class="location-input">
+                <label for="location">Location:</label>
+                <input type="text" id="location" placeholder="Enter city or area">
+                <button onclick="getLocation()">📍 Use My Location</button>
+            </div>
+            
+            <div class="search-input">
+                <label for="keywords">Keywords:</label>
+                <input type="text" id="keywords" placeholder="concert, festival, meetup...">
+                <button onclick="triggerScrape()">🔍 Search Events</button>
+            </div>
+        </div>
+
+        <div class="status-bar" id="statusBar">
+            <span>Status: <strong id="statusText">Ready</strong></span>
+            <span id="eventCount">Events: 0</span>
+        </div>
+
+        <div class="main-content">
+            <section class="most-crowded" id="mostCrowdedSection" style="display: none;">
+                <h2>🔥 Most Crowded Event Near You</h2>
+                <div class="event-card highlighted" id="mostCrowdedCard">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </section>
+
+            <section class="events-grid">
+                <h2>All Events</h2>
+                <div class="event-list" id="eventList">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </section>
+        </div>
+
+        <div class="map-section">
+            <h2>Event Map</h2>
+            <div id="map" style="height: 400px; background: #f0f0f0; border-radius: 8px;">
+                <p style="text-align: center; padding: 150px 0; color: #666;">
+                    Map integration requires Google Maps API key
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
