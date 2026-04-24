@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="orb-g" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FF68B7" stop-opacity="0.9"></stop>
+      <stop offset="35%" stop-color="#B8447E" stop-opacity="0.75"></stop>
+      <stop offset="70%" stop-color="#6B3DB8" stop-opacity="0.7"></stop>
+      <stop offset="100%" stop-color="#8959FF" stop-opacity="0.85"></stop>
+    </radialGradient>
+  </defs>
+  <g stroke="url(#orb-g)" stroke-width="0.5" fill="none" opacity="0.9">
+
+    <g transform="translate(300 300)">
+      <ellipse rx="240" ry="240"></ellipse>
+      <ellipse rx="240" ry="210" transform="rotate(15)"></ellipse>
+      <ellipse rx="240" ry="180" transform="rotate(30)"></ellipse>
+      <ellipse rx="240" ry="150" transform="rotate(45)"></ellipse>
+      <ellipse rx="240" ry="120" transform="rotate(60)"></ellipse>
+      <ellipse rx="240" ry="90" transform="rotate(75)"></ellipse>
+      <ellipse rx="240" ry="60" transform="rotate(90)"></ellipse>
+      <ellipse rx="240" ry="30" transform="rotate(105)"></ellipse>
+      <ellipse rx="210" ry="240" transform="rotate(0)"></ellipse>
+      <ellipse rx="180" ry="240" transform="rotate(0)"></ellipse>
+      <ellipse rx="150" ry="240" transform="rotate(0)"></ellipse>
+      <ellipse rx="120" ry="240" transform="rotate(0)"></ellipse>
+      <ellipse rx="90" ry="240" transform="rotate(0)"></ellipse>
+      <ellipse rx="60" ry="240" transform="rotate(0)"></ellipse>
+      <ellipse rx="30" ry="240" transform="rotate(0)"></ellipse>
+    </g>
+  </g>
+</svg>
